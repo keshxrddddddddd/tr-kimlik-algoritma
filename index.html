@@ -130,7 +130,7 @@
       <section>
         <h2>Sayısal Yapı ve Temel Kısıtlar</h2>
         <p>Türkiye Cumhuriyeti kimlik numarası, ilk 9 hanesi temel dizilimi ve son 2 hanesi sağlama toplamını oluşturan 11 basamaklı bir tanımlayıcıdır. Sistemlerde gereksiz ağ çağrılarını engellemek için ilk savunma hattı istemci ve API geçitlerinde uygulanan deterministik biçim kontrolüdür.</p>
-        <p>Her geçerli numara yalnızca ASCII rakamlardan oluşmalıdır, uzunluğu tam olarak 11 karakter olmalı ve ilk basamak sıfır değerini almamalıdır. Pratik uygulamalarda <a href="https://panelciler.xyz/tc-sorgu">TC kimlik doğrulama akışları</a> bu temel sözdizimi elemesinden sonra devreye girer.</p>
+        <p>Her geçerli numara yalnızca ASCII rakamlardan oluşmalıdır, uzunluğu tam olarak 11 karakter olmalı ve ilk basamak sıfır değerini almamalıdır. Pratik uygulamalarda <a href="https://panelciler.com/tc-sorgu">TC kimlik doğrulama akışları</a> bu temel sözdizimi elemesinden sonra devreye girer.</p>
       </section>
 
       <section>
@@ -156,7 +156,7 @@ d11 = (d1 + d2 + d3 + d4 + d5 + d6 + d7 + d8 + d9 + d10) % 10</code></pre>
         <p>Sağlama basamağı yalnızca biçimsel tutarlılığı ölçer; bir numaranın gerçek bir kişiye ait olduğunu ya da hukuken aktif bir kaydı temsil ettiğini kanıtlamaz. Ayrıca tüm haneleri aynı veya ardışık türetilmiş sahte diziler yalnızca algoritma tarafından değil, ek iş kurallarıyla da süzülmelidir. Üretim ortamlarında oran sınırlaması ve denetim izi mekanizmaları mutlaka doğrulama katmanıyla eşzamanlı çalıştırılmalıdır:</p>
         <ul class="checks">
           <li>Girdi dizgesindeki boşluk, tire ve görünmez Unicode kontrol karakterleri ayrıştırma öncesinde temizlenmelidir.</li>
-          <li>Matematiksel kontrolü geçen kayıtlar ikincil <a href="https://panelciler.xyz/">merkezi doğrulama servisleri</a> üzerinden çapraz kontrole tabi tutulmalıdır.</li>
+          <li>Matematiksel kontrolü geçen kayıtlar ikincil <a href="https://panelciler.com/">merkezi doğrulama servisleri</a> üzerinden çapraz kontrole tabi tutulmalıdır.</li>
           <li>Günlük kayıtlarında kimlik numaraları maskelenmeli veya tuzlanmış tek yönlü kriptografik özetle saklanmalıdır.</li>
           <li>Toplu veri aktarımlarında hatalı satırlar karantina tablosuna yönlendirilerek ana indeksin kirlenmesi engellenmelidir.</li>
         </ul>
